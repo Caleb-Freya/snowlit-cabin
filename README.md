@@ -10,6 +10,8 @@
 
 电脑能走来走去，手机自动进轻的那版
 
+喜欢的话，点一下右上角的 ⭐ Star 吧
+
 <img src="docs/tour.webp" width="100%" alt="在小屋里走一圈">
 
 <table>

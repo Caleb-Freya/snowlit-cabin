@@ -10,6 +10,8 @@ A Christmas cabin you can step into, right in your browser
 
 Walk around on a computer; phones get a lighter version automatically
 
+If you like it, please leave a ⭐ Star at the top right
+
 <img src="docs/tour.webp" width="100%" alt="A walk around the cabin">
 
 <table>
