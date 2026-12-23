@@ -1,0 +1,21 @@
+第三方代码与字体的许可声明
+
+一、代码库
+1. three.js r186（vendor/three.*.js、vendor/jsm/；album.html 里另打包了一份）  MIT License
+   Copyright 2010-2026 Three.js Authors   https://github.com/mrdoob/three.js
+2. Draco 解码器（vendor/jsm/libs/draco/）  Apache License 2.0
+   Copyright The Draco Authors   https://github.com/google/draco
+   许可全文：https://www.apache.org/licenses/LICENSE-2.0
+3. GSAP 3.13.0（打包在 winter/vinyl.js 里，唱片机的动画用）  GSAP Standard "No Charge" License，不是 MIT
+   Copyright GreenSock   https://gsap.com/standard-license
+4. FXAA（vendor/jsm/shaders/FXAAShader.js）  出处与版权说明见该文件开头
+
+MIT License 全文（适用于 three.js）：
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+二、字体（winter/glass/*.woff2，裁过字数）  SIL Open Font License 1.1  https://openfontlicense.org
+   Zhi Mang Xing 志莽行书   https://github.com/googlefonts/zhimangxing
+   Caveat   https://github.com/googlefonts/caveat
+   Reenie Beanie（James Grieshaber）   https://github.com/google/fonts/tree/main/ofl/reeniebeanie
