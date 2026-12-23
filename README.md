@@ -27,7 +27,7 @@
 
 ## 在自己电脑上打开
 
-需要：一台电脑、新一点的浏览器（Chrome / Edge / Safari）、[Python 3](https://www.python.org/downloads/)。不用注册，不用密钥，不用编译。
+需要：一台电脑、新一点的浏览器（Chrome / Edge / Safari）、[Python 3](https://www.python.org/downloads/)。不用注册，不用密钥，不用编译，下载约 90 MB。
 
 ```
 git clone https://github.com/Caleb-Freya/snowlit-cabin.git

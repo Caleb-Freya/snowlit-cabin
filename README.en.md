@@ -27,7 +27,7 @@ Walk around on a computer; phones get a lighter version automatically
 
 ## Run it on your computer
 
-You need a computer, an up-to-date browser (Chrome / Edge / Safari) and [Python 3](https://www.python.org/downloads/). No sign-up, no keys, no build step.
+You need a computer, an up-to-date browser (Chrome / Edge / Safari) and [Python 3](https://www.python.org/downloads/). No sign-up, no keys, no build step; about 90 MB to download.
 
 ```
 git clone https://github.com/Caleb-Freya/snowlit-cabin.git
